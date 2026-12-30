@@ -1,0 +1,8 @@
+{
+  "name": "MYTIMESHEET",
+  "description": "MYTIMESHEET: Track Time. Stay Organized. Weekly timesheet, Normal and Overtime calculation, Malaysian public holidays, PDF and Excel reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
